@@ -16,7 +16,7 @@
 
 # Requerimientos No funcionales
 ### 1.Fácil de usar, con una interfaz intuitiva y menús claros.
-### 2.Tiempo de respuesta rápido en las operaciones de búsqueda y ordenamiento (optimización Big O).
+### 2.Tiempo de respuesta rápido en las operaciones de búsqueda y ordenamiento.
 ### 3.Garantiza la consistencia de los datos, evitando duplicidad o pérdida de información.
 ### 4.Permite una rápida actualización del inventario sin necesidad de reiniciar el programa.
 ### 5.Portátil, ejecutable en diferentes equipos sin depender de configuraciones complejas.
