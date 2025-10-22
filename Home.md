@@ -1,6 +1,6 @@
 # Enunciado
 ### Se utilizaría para empresas de compraventa de motos que comercializan tanto motos nuevas como usadas. Su principal dificultad es gestionar eficientemente las entradas y salidas de motos, así como controlar las ventas de los modelos vendidos.
-El objetivo es implementar un sistema inteligente que permita registrar, buscar, ordenar y actualizar la información de las motos de manera eficiente y dinámica, facilitando la gestión del inventario y optimizando la operación del concesionario.
+### El objetivo es implementar un sistema inteligente que permita registrar, buscar, ordenar y actualizar la información de las motos de manera eficiente y dinámica, facilitando la gestión del inventario y optimizando la operación del concesionario.
 
 # Requerimientos funcionales
 ### 1.Permitir registrar nuevas motos en el inventario (marca, modelo, cilindraje, año, precio, estado).
